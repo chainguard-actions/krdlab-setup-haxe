@@ -13,6 +13,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.0.2 | [`v2.0.2`](https://github.com/chainguard-actions/krdlab-setup-haxe/tree/v2.0.2) | [`23a78f7`](https://github.com/krdlab/setup-haxe/commit/23a78f711bc4a623db38eac90d351ff0027f0116) | [`HARDENING.md`](https://github.com/chainguard-actions/krdlab-setup-haxe/blob/v2.0.2/HARDENING.md) |
 | v2.1.0 | [`v2.1.0`](https://github.com/chainguard-actions/krdlab-setup-haxe/tree/v2.1.0) | [`d936675`](https://github.com/krdlab/setup-haxe/commit/d93667502be3b4f31a94a3308a74388f2e178a8d) | [`HARDENING.md`](https://github.com/chainguard-actions/krdlab-setup-haxe/blob/v2.1.0/HARDENING.md) |
 | v2.1.1 | [`v2.1.1`](https://github.com/chainguard-actions/krdlab-setup-haxe/tree/v2.1.1) | [`18e4b48`](https://github.com/krdlab/setup-haxe/commit/18e4b483cfffca2fb8881530bf8a6cec39dac8fb) | [`HARDENING.md`](https://github.com/chainguard-actions/krdlab-setup-haxe/blob/v2.1.1/HARDENING.md) |
+| v2.2.0 | [`v2.2.0`](https://github.com/chainguard-actions/krdlab-setup-haxe/tree/v2.2.0) | [`c51ca7d`](https://github.com/krdlab/setup-haxe/commit/c51ca7d694b6b168f589af6fe6b154c907eb72db) | [`HARDENING.md`](https://github.com/chainguard-actions/krdlab-setup-haxe/blob/v2.2.0/HARDENING.md) |
 
 ## Privacy
 
